@@ -4,7 +4,7 @@
 
 const MAESTRY_CONFIG = {
   // Canal direto do botão principal em #contato (troque para https://wa.me/55... quando quiser)
-  contactUrl: "https://instagram.com/maestrycompany"
+  contactUrl: "https://wa.me/message/OZXZIMUKRYESB1"
 };
 
 document.documentElement.classList.add("js");
